@@ -4,7 +4,7 @@ An end-to-end **SQL Data Engineering portfolio project** built with **DuckDB** (
 
 ---
 
-![Data Engineering Job Market Summary](/Data_Engineer/images/Summary.jpg)
+![Data Engineering Job Market Summary](https://github.com/XxArifDanialxX/Data_Engineering_Portfolio/blob/main/images/Summary.jpg)
 
 ## Executive Summary
 
